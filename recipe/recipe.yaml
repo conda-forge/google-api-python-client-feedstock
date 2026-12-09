@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-api-python-client
-  version: "2.203.0"
+  version: "2.204.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/google_api_python_client-${{ version }}.tar.gz
-  sha256: 1ab7d533e189950ba7d1650949cf024363c259ff471d48f4d6c9420140977092
+  sha256: 383e30162a18d39854ef119163b624cf31ae40473842ccc5baed2375c67abafd
 
 build:
   number: 0
